@@ -3,7 +3,7 @@ Endless Car gaming arcade.
 <img width="1823" height="877" alt="Screenshot 2026-07-07 111018" src="https://github.com/user-attachments/assets/2fb267fb-10b0-4f40-9813-233abb254dfc" />
 
 ## Description
-A Clone of Dashy Crashy game on IOS
+A Clone of Dashy Crashy game for android.
 
 # Editor View
 https://drive.google.com/file/d/1omxa5vOoBH3081hAJWFLHPGgMJhQCBrU/view?usp=sharing
@@ -29,15 +29,12 @@ https://drive.google.com/file/d/1X7d2G1kQoygVrbQ17iVmgAZZV28fiDPW/view?usp=shari
 3. Install dependencies: ...
 4. Run: ...
 
-## Usage
-How to use the project.
+## Usage and Contributing
+This is an open sources project - Consider this is yours!
 
 ## Technologies
-- Language: ...
-- Framework: ...
-
-## Contributing
-How to contribute.
+- Language: C#, HLSL
+- Framework: .Net
 
 ## License
 MIT
