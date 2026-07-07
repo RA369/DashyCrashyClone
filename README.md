@@ -7,7 +7,7 @@ A Clone of Dashy Crashy game for android.
 
 # Editor View [Peek] (https://drive.google.com/file/d/1omxa5vOoBH3081hAJWFLHPGgMJhQCBrU/view?usp=sharing)
 
-# APK [Download here]([https://example.com](https://drive.google.com/file/d/1X7d2G1kQoygVrbQ17iVmgAZZV28fiDPW/view?usp=sharing))
+# APK [Download here](https://example.com](https://drive.google.com/file/d/1X7d2G1kQoygVrbQ17iVmgAZZV28fiDPW/view?usp=sharing)
 
 ## Gameplay
 - Swipe left and right to change lanes.
