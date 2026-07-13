@@ -22,15 +22,8 @@ A Clone of Dashy Crashy game for android.
 <img width="1819" height="884" alt="Screenshot 2026-07-07 111201" src="https://github.com/user-attachments/assets/3db52561-1e3b-43d5-9c6f-d36d13cd8621" />
 <img width="1821" height="868" alt="Screenshot 2026-07-07 111106" src="https://github.com/user-attachments/assets/df1feaf4-761a-47e0-aa27-a0a2d24ab4ce" />
 
-
-## Installation
-1. Prerequisites: ...
-2. Clone repo: `git clone ...`
-3. Install dependencies: ...
-4. Run: ...
-
 ## Usage and Contributing
-This is an open sources project - Consider this is yours!
+This is an open sources project. Feel free to contribute!
 
 ## Technologies
 - Language: C#, HLSL
